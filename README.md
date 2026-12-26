@@ -35,6 +35,7 @@ Then ask your agent to "humanize draft.tex", or type `/humanize draft.tex resear
 | `social-post` | social media posts | your own samples |
 | `technical-docs` | READMEs and documentation | your own samples |
 | `application` | cover letters, statements of purpose | your own samples |
+| `grant-proposal` | grant proposals, funding applications | your own samples |
 
 A baseline built from your own writing beats any built-in one.
 

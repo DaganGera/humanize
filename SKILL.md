@@ -59,6 +59,7 @@ Files: write the result to a copy (`name.humanized.ext`) unless told to edit in 
 | Social post | `profiles/social-post.md` | none: use the writer's samples |
 | Technical docs, README | `profiles/technical-docs.md` | none: use the writer's samples |
 | Cover letter, statement of purpose | `profiles/application.md` | none: use the writer's samples |
+| Grant proposal, funding application | `profiles/grant-proposal.md` | none: use the writer's samples |
 
 ## If the user asks about AI detectors
 
